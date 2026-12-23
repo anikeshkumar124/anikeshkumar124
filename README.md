@@ -29,6 +29,8 @@
 
 | Project | What it does |
 |---|---|
+| [Mini Redis](https://github.com/anikeshkumar124/mini-redis) | Key-value server with TTL, persistence and CI tests |
+| [Mini Interpreter](https://github.com/anikeshkumar124/mini-interpreter) | Tokenizer, recursive-descent parser and evaluator |
 | [S-Box Lab](https://github.com/anikeshkumar124/sbox-lab) | Chaos-based S-boxes with nonlinearity, SAC and differential metrics |
 | [C++ Thread Pool](https://github.com/anikeshkumar124/cpp-thread-pool) | Header-only pool with futures |
 | [LRU Cache](https://github.com/anikeshkumar124/lru-cache-cpp) | O(1) cache in C++17 |
