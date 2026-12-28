@@ -41,6 +41,10 @@ I teach computer science and develop research software at the intersection of **
 
 ## Selected research
 
+### Agentic AI & tool orchestration
+
+- [**ToolRoute Resilience Lab**](https://github.com/anikeshkumar124/toolroute-resilience-lab) — Constrained adaptive tool routing under reliability shifts, tested on paired seeded simulations.
+
 ### Machine learning & AI
 
 - [**RAG Retrieval Evaluation**](https://github.com/anikeshkumar124/rag-retrieval-evaluation-lab) — Retrieval methods, relevance metrics and query robustness.
