@@ -1,44 +1,64 @@
-<h1 align="center">Hi, I'm Anikesh Kumar 👋</h1>
-
-<p align="center"><b>Software Developer · M.Tech in Information Technology, DTU</b><br>Full-stack & AI applications · Secure and embedded systems</p>
+<h1 align="center">Anikesh Kumar</h1>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/anikesh-kumar-7297aa169/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+<b>Software Developer</b> · M.Tech in Information Technology, Delhi Technological University<br>
+Full-stack and AI applications · Systems and security
+</p>
+
+<p align="center">
+<a href="https://www.linkedin.com/in/anikesh-kumar-7297aa169/"><img src="https://img.shields.io/badge/LinkedIn-111827?style=flat-square" alt="LinkedIn"></a>
+<a href="https://github.com/anikeshkumar124?tab=repositories"><img src="https://img.shields.io/badge/All_Repositories-111827?style=flat-square" alt="All repositories"></a>
 </p>
 
 ---
 
-## 🧰 Tech Stack
+### About
 
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-B8860B?style=for-the-badge&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-0F766E?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-C2410C?style=for-the-badge&logo=firebase&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
+I build web and AI applications, and I like understanding what runs underneath them: servers, caches, interpreters and schedulers.
 
-## 🌐 Full-Stack & AI
+### Toolkit
 
-| Project | What it does |
+| Area | Technologies |
 |---|---|
-| [Code Crucible](https://github.com/anikeshkumar124/CODECRUCIBLE) | Coding practice platform with AI-powered execution and code review |
-| [Bus Tracker](https://github.com/anikeshkumar124/BUS-TRACKER-) | School bus tracking with QR check-in and proximity alerts |
-| [Office Tracker](https://github.com/anikeshkumar124/OFFICE-TRACKER) | Location-based attendance with an admin dashboard |
-| [Chat App](https://github.com/anikeshkumar124/chat-app) | Real-time messaging with JWT authentication |
-| [AI Summariser](https://github.com/anikeshkumar124/ai-summariser) | Note summarisation with Google Gemini |
-| [Puja Samagri](https://github.com/anikeshkumar124/PUJA-SAMAGRI) | Devotional services web app with AI assistants |
+| Languages | C++ · Python · JavaScript · TypeScript |
+| Web | React · Next.js · Node.js · Tailwind CSS |
+| Data and cloud | MongoDB · MySQL · Firebase · Docker |
+| Embedded | Arduino |
 
-## ⚙️ Systems, Security & Embedded
+### Selected work
 
-| Project | What it does |
+| Project | Summary |
 |---|---|
-| [Mini Redis](https://github.com/anikeshkumar124/mini-redis) | Key-value server with TTL, persistence and CI tests |
-| [Mini Interpreter](https://github.com/anikeshkumar124/mini-interpreter) | Tokenizer, recursive-descent parser and evaluator |
-| [S-Box Lab](https://github.com/anikeshkumar124/sbox-lab) | Chaos-based S-boxes with nonlinearity, SAC and differential metrics |
-| [C++ Thread Pool](https://github.com/anikeshkumar124/cpp-thread-pool) | Header-only pool with futures |
-| [LRU Cache](https://github.com/anikeshkumar124/lru-cache-cpp) | O(1) cache in C++17 |
-| [Lexical Analyzer](https://github.com/anikeshkumar124/cpp-lexical-analyzer) | Tokenizer for a C-like language |
-| [Port Scanner](https://github.com/anikeshkumar124/python-port-scanner) | Concurrent TCP scanner in Python |
-| [Smart Car Parking](https://github.com/anikeshkumar124/smartcarparking-system) | Sensor-based parking with Arduino |
+| [**Code Crucible**](https://github.com/anikeshkumar124/CODECRUCIBLE) | Coding practice platform with AI-powered execution and code review |
+| [**Mini Redis**](https://github.com/anikeshkumar124/mini-redis) | Key-value server with asyncio, TTL and persistence |
+| [**S-Box Lab**](https://github.com/anikeshkumar124/sbox-lab) | Chaos-based S-box generation with cryptographic strength metrics |
+| [**Bus Tracker**](https://github.com/anikeshkumar124/BUS-TRACKER-) | School bus tracking with QR check-in and proximity alerts |
 
-## 🎓 Education
+### Experiments and benchmarks
 
-- **M.Tech, Information Technology** · Delhi Technological University (2023–2025)
-- **B.Tech, Computer Science & Engineering** · ICFAI University Jharkhand (2017–2021)
+| Project | Focus |
+|---|---|
+| [RAG Retrieval Evaluation](https://github.com/anikeshkumar124/rag-retrieval-evaluation-lab) | BM25, TF-IDF and rank fusion with ablations |
+| [Tail Latency Load Balancing](https://github.com/anikeshkumar124/tail-latency-load-balancing-lab) | Load-balancing policies under bursty workloads |
+| [Federated Robustness](https://github.com/anikeshkumar124/federated-robustness-benchmark) | Non-IID clients and Byzantine updates |
+| [Quorum Consistency](https://github.com/anikeshkumar124/quorum-consistency-faultlab) | Replicated storage under latency and faults |
+| [Conformal Regression](https://github.com/anikeshkumar124/conformal-regression-benchmark) | Prediction intervals under covariate shift |
+
+<details>
+<summary><b>More projects</b></summary>
+<br>
+
+**Applications:** [Office Tracker](https://github.com/anikeshkumar124/OFFICE-TRACKER) · [Chat App](https://github.com/anikeshkumar124/chat-app) · [AI Summariser](https://github.com/anikeshkumar124/ai-summariser) · [DocQA](https://github.com/anikeshkumar124/docqa) · [Puja Samagri](https://github.com/anikeshkumar124/PUJA-SAMAGRI) · [Portfolio](https://github.com/anikeshkumar124/portfolio)
+
+**Systems:** [C++ Thread Pool](https://github.com/anikeshkumar124/cpp-thread-pool) · [LRU Cache](https://github.com/anikeshkumar124/lru-cache-cpp) · [SQLite Job Queue](https://github.com/anikeshkumar124/sqlite-job-queue) · [Mini Interpreter](https://github.com/anikeshkumar124/mini-interpreter) · [Lexical Analyzer](https://github.com/anikeshkumar124/cpp-lexical-analyzer)
+
+**Simulators and tools:** [OS Scheduling](https://github.com/anikeshkumar124/os-scheduling-lab) · [Network Routing](https://github.com/anikeshkumar124/network-routing-lab) · [ML Metrics](https://github.com/anikeshkumar124/ml-metrics-lab) · [Port Scanner](https://github.com/anikeshkumar124/python-port-scanner)
+
+**Hardware:** [Smart Car Parking](https://github.com/anikeshkumar124/smartcarparking-system)
+
+</details>
+
+### Education
+
+**M.Tech, Information Technology** · Delhi Technological University · 2023–2025<br>
+**B.Tech, Computer Science and Engineering** · ICFAI University Jharkhand · 2017–2021
