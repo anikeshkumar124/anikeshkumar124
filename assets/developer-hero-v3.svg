@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="345" viewBox="0 0 1200 345" role="img" aria-labelledby="name">
+<title id="name">Anikesh Kumar | AI Researcher and Software Developer | CSE Professor | PhD Scholar at DTU</title>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08111e"/><stop offset=".62" stop-color="#101d31"/><stop offset="1" stop-color="#142840"/></linearGradient>
+ <linearGradient id="accent"><stop stop-color="#64dded"/><stop offset="1" stop-color="#6e97ff"/></linearGradient>
+ <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#6da4d2" stroke-opacity=".07" stroke-width="1"/></pattern>
+ <radialGradient id="halo"><stop stop-color="#2563eb" stop-opacity=".22"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/></radialGradient>
+ <clipPath id="clip"><rect width="1200" height="345" rx="12"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+ <rect width="1200" height="345" fill="url(#bg)"/>
+ <rect width="1200" height="345" fill="url(#grid)"/>
+ <ellipse cx="978" cy="156" rx="280" ry="260" fill="url(#halo)"/>
+ <rect x="0" y="0" width="1200" height="5" fill="url(#accent)"/>
+ <g stroke="#74b8dc" stroke-width="1.7" fill="none" opacity=".62">
+  <path d="M881 68L1010 36 1115 105 1136 240 1011 305 867 240 841 150Z"/>
+  <path d="M881 68L952 104 1010 36M1115 105L1038 118 1010 36M1136 240L1055 222 1115 105M1011 305L1055 222 967 236 1011 305M867 240L967 236 841 150M841 150L952 104 967 236M952 104L1038 118 1055 222 967 236Z"/>
+  <path d="M952 104L1038 118M1038 118L967 236"/>
+ </g>
+ <g fill="#85dcf1"><circle cx="881" cy="68" r="4"/><circle cx="1010" cy="36" r="4"/><circle cx="1115" cy="105" r="4"/><circle cx="1136" cy="240" r="4"/><circle cx="1011" cy="305" r="4"/><circle cx="867" cy="240" r="4"/><circle cx="841" cy="150" r="4"/></g>
+ <g fill="#152940" stroke="#67dbe6" stroke-width="2"><circle cx="952" cy="104" r="8"/><circle cx="1038" cy="118" r="8"/><circle cx="1055" cy="222" r="8"/><circle cx="967" cy="236" r="8"/></g>
+ <rect x="940" y="138" width="123" height="62" rx="14" fill="#0b1526" stroke="#5ccfdf" stroke-width="2"/>
+ <text x="1001" y="180" text-anchor="middle" font-family="monospace" font-size="37" font-weight="700" fill="#c5f7ff">&lt;/&gt;</text>
+ <text x="62" y="68" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" letter-spacing="3" fill="#7fe7f7">BUILD · RESEARCH · ENGINEER</text>
+ <text x="59" y="159" font-family="Arial,Helvetica,sans-serif" font-size="88" font-weight="700" letter-spacing="-3" fill="#f5f8ff">Anikesh Kumar</text>
+ <text x="62" y="214" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="600" fill="#a7cfff">AI Researcher &amp; Software Developer</text>
+ <text x="62" y="258" font-family="Arial,Helvetica,sans-serif" font-size="29" fill="#c2cfdf">CSE Professor · PhD Scholar at DTU</text>
+ <path d="M62 292H758" stroke="#4a6c8d" stroke-width="1.5"/>
+ <text x="62" y="321" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#8cacc9">Artificial Intelligence   /   Secure Systems   /   Open Research</text>
+</g>
+<rect x="1" y="1" width="1198" height="343" rx="11" fill="none" stroke="#355473" stroke-width="2"/>
+</svg>
