@@ -11,13 +11,25 @@
   <a href="#selected-research">Research</a>
 </p>
 
-I teach computer science and develop research-oriented software in artificial intelligence, machine learning and distributed systems. My work emphasizes reproducibility, reliable evaluation and sound software engineering.
+I teach computer science and develop research software at the intersection of **AI, machine learning and distributed systems**. My work focuses on reproducible experiments, reliable evaluation and robust software engineering.
 
 ## Technology stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,js,ts,git,linux,react,nextjs,nodejs&theme=dark" alt="Python, C++, JavaScript, TypeScript, Git, Linux, React, Next.js, Node.js">
-</p>
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,cpp,js,ts&theme=dark" alt="Python, C++, JavaScript, TypeScript">
+
+**Application engineering**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind&theme=dark" alt="React, Next.js, Node.js, Express, Tailwind CSS">
+
+**Databases & developer tools**
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase,git,github,linux,docker&theme=dark" alt="MySQL, MongoDB, Firebase, Git, GitHub, Linux, Docker">
+
+**AI & cloud research tooling — current focus**
+
+<img src="https://skillicons.dev/icons?i=sklearn,pytorch,fastapi,aws,postgres&theme=dark" alt="scikit-learn, PyTorch, FastAPI, AWS, PostgreSQL">
 
 ## Research interests
 
@@ -31,18 +43,18 @@ I teach computer science and develop research-oriented software in artificial in
 
 ### Machine learning & AI
 
-- [RAG Retrieval Evaluation](https://github.com/anikeshkumar124/rag-retrieval-evaluation-lab) — Retrieval methods, relevance metrics and query robustness.
-- [Federated Robustness Benchmark](https://github.com/anikeshkumar124/federated-robustness-benchmark) — Robust aggregation under non-IID and simulated adversarial clients.
-- [Conformal Regression](https://github.com/anikeshkumar124/conformal-regression-benchmark) — Uncertainty quantification and distribution shift.
-- [ML Leakage Validation](https://github.com/anikeshkumar124/overlap-leakage-validation-lab) — Overlapping-window data leakage and validation.
-- [Streaming Drift](https://github.com/anikeshkumar124/streaming-drift-benchmark) — Distribution monitoring and calibration.
+- [**RAG Retrieval Evaluation**](https://github.com/anikeshkumar124/rag-retrieval-evaluation-lab) — Retrieval methods, relevance metrics and query robustness.
+- [**Federated Robustness Benchmark**](https://github.com/anikeshkumar124/federated-robustness-benchmark) — Robust aggregation under non-IID and simulated adversarial clients.
+- [**Conformal Regression**](https://github.com/anikeshkumar124/conformal-regression-benchmark) — Uncertainty quantification and distribution shift.
+- [**ML Leakage Validation**](https://github.com/anikeshkumar124/overlap-leakage-validation-lab) — Overlapping-window data leakage and validation.
+- [**Streaming Drift**](https://github.com/anikeshkumar124/streaming-drift-benchmark) — Distribution monitoring and calibration.
 
 ### Distributed systems
 
-- [Quorum Consistency Fault Lab](https://github.com/anikeshkumar124/quorum-consistency-faultlab) — Availability, consistency and replica failures.
-- [Tail Latency Load Balancing](https://github.com/anikeshkumar124/tail-latency-load-balancing-lab) — Dispatch policies and performance under heterogeneous workloads.
+- [**Quorum Consistency Fault Lab**](https://github.com/anikeshkumar124/quorum-consistency-faultlab) — Availability, consistency and replica failures.
+- [**Tail Latency Load Balancing**](https://github.com/anikeshkumar124/tail-latency-load-balancing-lab) — Dispatch policies and performance under heterogeneous workloads.
 
-*These repositories contain experimental research prototypes, not claims of peer-reviewed publication.*
+*Independent experimental prototypes with documented methodology, benchmarks and limitations.*
 
 ## Software engineering
 
