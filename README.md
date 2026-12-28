@@ -46,4 +46,4 @@
 
 <img src="./assets/h-edu.svg" alt="Education" width="100%">
 
-<img src="./assets/education.svg" alt="M.Tech Information Technology, DTU, 2023 to 2025. B.Tech Computer Science and Engineering, ICFAI University Jharkhand, 2017 to 2021" width="100%">
+<img src="./assets/education.svg" alt="PhD Artificial Intelligence, DTU, 2025 to present. M.Tech Information Technology, DTU, 2023 to 2025. B.Tech Computer Science and Engineering, ICFAI University Jharkhand, 2017 to 2021" width="100%">
