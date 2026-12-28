@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Anikesh Kumar — CSE Professor, PhD Scholar at DTU, AI Researcher and Software Developer">
+  <img src="./assets/research-profile-banner.svg" width="100%" alt="Anikesh Kumar — CSE Professor, PhD Scholar at DTU, AI Researcher and Software Developer">
 </p>
 
 <p align="center">
