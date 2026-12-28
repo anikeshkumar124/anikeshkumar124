@@ -1,4 +1,4 @@
-<h1 align="center">Anikesh Kumar</h1>
+<p align="center"><img src="./banner.svg" alt="Anikesh Kumar, Software Developer" width="100%"></p>
 
 <p align="center">
 <b>Software Developer</b> · M.Tech in Information Technology, Delhi Technological University<br>
