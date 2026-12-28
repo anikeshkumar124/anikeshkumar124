@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="178" viewBox="0 0 1200 178" role="img" aria-label="Portfolio snapshot December 28, 2026: 36 repositories, 7 selected research experiments, target of 100 research projects">
+<rect x="1" y="1" width="1198" height="176" rx="12" fill="#0d192b" stroke="#304962" stroke-width="2"/>
+<path d="M400 25V151M800 25V151" stroke="#304962" stroke-width="2"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="200" y="36" text-anchor="middle" font-size="21" letter-spacing="1.2" font-weight="700" fill="#a0b8d0">REPOSITORIES</text>
+<text x="200" y="107" text-anchor="middle" font-size="64" font-weight="700" fill="#f2f6fc">36</text>
+<text x="200" y="145" text-anchor="middle" font-size="23" fill="#9bc5ed">GitHub portfolio</text>
+<text x="600" y="36" text-anchor="middle" font-size="21" letter-spacing="1.2" font-weight="700" fill="#a0b8d0">FEATURED LABS</text>
+<text x="600" y="107" text-anchor="middle" font-size="64" font-weight="700" fill="#70e1e6">7</text>
+<text x="600" y="145" text-anchor="middle" font-size="23" fill="#9bc5ed">Selected experiments</text>
+<text x="1000" y="36" text-anchor="middle" font-size="21" letter-spacing="1.2" font-weight="700" fill="#a0b8d0">PROJECT GOAL</text>
+<text x="1000" y="107" text-anchor="middle" font-size="64" font-weight="700" fill="#91b3ff">100</text>
+<text x="1000" y="145" text-anchor="middle" font-size="23" fill="#9bc5ed">Mission 2027 target</text>
+</g></svg>
