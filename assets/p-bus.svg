@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="270" viewBox="0 0 590 270">
+<rect width="590" height="270" rx="6" fill="#0c0c0e"/>
+<rect x="10" y="10" width="570" height="250" fill="none" stroke="#b89b66" opacity="0.5"/>
+<g transform="translate(295,66)" fill="none" stroke="#b89b66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M0 22 C-10 8 -18 0 -18 -8 C-18 -32 18 -32 18 -8 C18 0 10 8 0 22 Z"/><circle cx="0" cy="-9" r="6"/></g><text x="295" y="142" text-anchor="middle" font-family="Cormorant Garamond, EB Garamond, Garamond, Georgia, 'Times New Roman', serif" font-size="36" letter-spacing="1" fill="#f3efe6">Bus Tracker</text><line x1="265" y1="162" x2="325" y2="162" stroke="#b89b66" stroke-width="1.5" opacity="1"/><text x="295" y="202" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="19" letter-spacing="0" fill="#b9b4a8">School bus tracking with QR</text><text x="295" y="230" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="19" letter-spacing="0" fill="#b9b4a8">check-in and proximity alerts</text>
+</svg>
