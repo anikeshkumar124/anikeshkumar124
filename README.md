@@ -1,49 +1,81 @@
-<p align="center"><img src="./assets/hero.svg" alt="Anikesh Kumar, AI, Machine Learning and Generative AI Expert, M.Tech in Information Technology, DTU. Full-stack and AI applications, systems and security" width="100%"></p>
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Anikesh Kumar — CSE Professor, PhD Scholar at DTU, AI Researcher and Software Developer">
+</p>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/anikesh-rajput-7297aa169/"><img src="https://img.shields.io/badge/LinkedIn-0c0c0e?style=for-the-badge&labelColor=0c0c0e&color=b89b66" alt="LinkedIn"></a>
-<a href="https://github.com/anikeshkumar124?tab=repositories"><img src="https://img.shields.io/badge/All_Repositories-0c0c0e?style=for-the-badge&labelColor=0c0c0e&color=b89b66" alt="All Repositories"></a>
+  <a href="https://www.linkedin.com/in/anikesh-rajput-7297aa169/"><b>LinkedIn</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/anikeshkumar124?tab=repositories"><b>Explore repositories</b></a>
+  &nbsp;·&nbsp;
+  <a href="#research-portfolio"><b>Research portfolio</b></a>
 </p>
 
-<p align="center"><i>I build web and AI applications, and I like understanding what runs underneath them:<br>servers, caches, interpreters and schedulers.</i></p>
+I work at the intersection of **computer science education, artificial intelligence and software engineering**. My focus is on turning research questions into testable software, understanding system behavior, and making experiments reproducible.
 
-<img src="./assets/h-toolkit.svg" alt="Toolkit" width="100%">
+## Research portfolio
 
-<img src="./assets/toolkit.svg" alt="C++, Python, JavaScript, TypeScript, React, Next.js, Node.js, Tailwind CSS, MongoDB, MySQL, Firebase, Docker, Arduino" width="100%">
+Selected experimental projects with documented methods, runnable code, benchmark comparisons and limitations. These are research-oriented prototypes, not claims of peer-reviewed publication or production readiness.
 
-<img src="./assets/h-work.svg" alt="Selected work" width="100%">
+| Research project | Investigation |
+| :--- | :--- |
+| [RAG Retrieval Evaluation](https://github.com/anikeshkumar124/rag-retrieval-evaluation-lab) | BM25, TF-IDF and rank fusion under query paraphrasing |
+| [Federated Robustness](https://github.com/anikeshkumar124/federated-robustness-benchmark) | Non-IID federated clients and robust aggregation under simulated adversarial updates |
+| [Conformal Regression](https://github.com/anikeshkumar124/conformal-regression-benchmark) | Uncertainty calibration, interval width and covariate shift |
+| [Leakage Validation Lab](https://github.com/anikeshkumar124/overlap-leakage-validation-lab) | Overlapping-window leakage and defensible ML validation |
+| [Quorum Consistency Lab](https://github.com/anikeshkumar124/quorum-consistency-faultlab) | Replica failures, consistency, availability and latency trade-offs |
+| [Tail-Latency Lab](https://github.com/anikeshkumar124/tail-latency-load-balancing-lab) | Load-balancing strategies under heterogeneous and bursty workloads |
+| [Streaming Drift](https://github.com/anikeshkumar124/streaming-drift-benchmark) | Distribution-shift monitoring and false-alarm calibration |
 
-<p align="center">
-<a href="https://github.com/anikeshkumar124/CODECRUCIBLE"><img src="./assets/p-crucible.svg" alt="Code Crucible" width="49%"></a>
-<a href="https://github.com/anikeshkumar124/mini-redis"><img src="./assets/p-redis.svg" alt="Mini Redis" width="49%"></a>
-<a href="https://github.com/anikeshkumar124/sbox-lab"><img src="./assets/p-sbox.svg" alt="S-Box Lab" width="49%"></a>
-<a href="https://github.com/anikeshkumar124/BUS-TRACKER-"><img src="./assets/p-bus.svg" alt="Bus Tracker" width="49%"></a>
-</p>
+## Research & engineering interests
 
-<img src="./assets/h-labs.svg" alt="Experiments and benchmarks" width="100%">
+| Area | Research direction |
+| :--- | :--- |
+| **AI & machine learning** | Reliable evaluation, deep learning, uncertainty and data-centric ML |
+| **Generative & agentic AI** | LLMs, RAG, multi-agent systems, MCP, A2A and context engineering |
+| **Cybersecurity & networks** | AI security, trustworthy systems, network research and distributed computing |
+| **AI infrastructure** | MLOps, LLMOps, cloud systems, GPU computing and performance engineering |
+| **Software systems** | Data structures, operating systems, architecture and scalable software engineering |
 
-<p>
-<a href="https://github.com/anikeshkumar124/rag-retrieval-evaluation-lab"><img src="./assets/l-rag.svg" alt="RAG Retrieval Evaluation" width="100%"></a>
-<a href="https://github.com/anikeshkumar124/tail-latency-load-balancing-lab"><img src="./assets/l-latency.svg" alt="Tail Latency Load Balancing" width="100%"></a>
-<a href="https://github.com/anikeshkumar124/federated-robustness-benchmark"><img src="./assets/l-federated.svg" alt="Federated Robustness" width="100%"></a>
-<a href="https://github.com/anikeshkumar124/quorum-consistency-faultlab"><img src="./assets/l-quorum.svg" alt="Quorum Consistency" width="100%"></a>
-<a href="https://github.com/anikeshkumar124/conformal-regression-benchmark"><img src="./assets/l-conformal.svg" alt="Conformal Regression" width="100%"></a>
-</p>
+## Engineering projects
+
+| Project | Focus |
+| :--- | :--- |
+| [CodeCrucible](https://github.com/anikeshkumar124/CODECRUCIBLE) | Browser-based coding practice and AI-powered review |
+| [Mini Redis](https://github.com/anikeshkumar124/mini-redis) | In-memory storage and systems fundamentals |
+| [S-Box Lab](https://github.com/anikeshkumar124/sbox-lab) | Experimental cryptographic substitution-box analysis |
+| [C++ Thread Pool](https://github.com/anikeshkumar124/cpp-thread-pool) | Concurrency primitives, futures and tests |
 
 <details>
-<summary><b>More projects</b></summary>
-<br>
+<summary>More systems and applications</summary>
 
-**Applications:** [Office Tracker](https://github.com/anikeshkumar124/OFFICE-TRACKER) · [Chat App](https://github.com/anikeshkumar124/chat-app) · [AI Summariser](https://github.com/anikeshkumar124/ai-summariser) · [DocQA](https://github.com/anikeshkumar124/docqa) · [Puja Samagri](https://github.com/anikeshkumar124/PUJA-SAMAGRI) · [Portfolio](https://github.com/anikeshkumar124/portfolio)
-
-**Systems:** [C++ Thread Pool](https://github.com/anikeshkumar124/cpp-thread-pool) · [LRU Cache](https://github.com/anikeshkumar124/lru-cache-cpp) · [SQLite Job Queue](https://github.com/anikeshkumar124/sqlite-job-queue) · [Mini Interpreter](https://github.com/anikeshkumar124/mini-interpreter) · [Lexical Analyzer](https://github.com/anikeshkumar124/cpp-lexical-analyzer)
-
-**Simulators and tools:** [OS Scheduling](https://github.com/anikeshkumar124/os-scheduling-lab) · [Network Routing](https://github.com/anikeshkumar124/network-routing-lab) · [ML Metrics](https://github.com/anikeshkumar124/ml-metrics-lab) · [Port Scanner](https://github.com/anikeshkumar124/python-port-scanner)
-
-**Hardware:** [Smart Car Parking](https://github.com/anikeshkumar124/smartcarparking-system)
+- **Systems:** [LRU Cache](https://github.com/anikeshkumar124/lru-cache-cpp) · [SQLite Job Queue](https://github.com/anikeshkumar124/sqlite-job-queue) · [Mini Interpreter](https://github.com/anikeshkumar124/mini-interpreter)
+- **Teaching labs:** [OS Scheduling](https://github.com/anikeshkumar124/os-scheduling-lab) · [Network Routing](https://github.com/anikeshkumar124/network-routing-lab) · [ML Metrics](https://github.com/anikeshkumar124/ml-metrics-lab)
+- **Applications:** [DocQA](https://github.com/anikeshkumar124/docqa) · [AI Summariser](https://github.com/anikeshkumar124/ai-summariser) · [Bus Tracker](https://github.com/anikeshkumar124/BUS-TRACKER-)
 
 </details>
 
-<img src="./assets/h-edu.svg" alt="Education" width="100%">
+## Technical direction
 
-<img src="./assets/education.svg" alt="PhD Artificial Intelligence, DTU, 2025 to present. M.Tech Information Technology, DTU, 2023 to 2025. B.Tech Computer Science and Engineering, ICFAI University Jharkhand, 2017 to 2021" width="100%">
+**Languages used in my portfolio:** Python, C++, JavaScript, TypeScript and SQL.
+
+**Current learning and implementation roadmap:** C, Java, Linux, PyTorch, Hugging Face, LangGraph, FastAPI, PostgreSQL, Docker, AWS and network simulation. The roadmap represents areas of ongoing development, not certifications or proficiency claims.
+
+## Academic background
+
+| Qualification | Institution |
+| :--- | :--- |
+| **PhD — pursuing** | Delhi Technological University (DTU) |
+| **M.Tech — Information Technology** | Delhi Technological University (DTU) |
+| **B.Tech — Computer Science & Engineering** | ICFAI University, Jharkhand |
+
+## Mission 2027
+
+My long-term portfolio goal is **100 distinct, research-oriented software projects** across AI/ML, deep learning, LLMs, agents, emerging protocols, cybersecurity, distributed systems, cloud/AI infrastructure, frontier research and advanced software engineering.
+
+Each project is intended to meet a ten-part quality standard: research problem, literature references, architecture, modular source, reproducible setup, baselines, benchmarks, tests, documentation, and results with limitations. The target is aspirational; only independently checked projects should be counted as verified.
+
+I welcome academic discussions, research collaboration and technically substantive open-source contributions.
+
+---
+
+<p align="center"><i>Build with purpose. Evaluate with rigor. Share with clarity.</i></p>
