@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t">
+<title id="t">Anikesh Kumar — CSE Professor, PhD Scholar at DTU, AI Researcher and Software Developer</title>
+<defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#172733"/><stop offset="1" stop-color="#0b1723"/></linearGradient><clipPath id="c"><rect width="1200" height="340" rx="18"/></clipPath></defs>
+<g clip-path="url(#c)">
+<rect width="1200" height="340" fill="#f6f7f5"/>
+<rect x="865" width="335" height="340" fill="url(#a)"/>
+<path d="M865 0H1200V340H865Z" stroke="#27434a" fill="none"/>
+<g fill="none" stroke="#7ba3a1" stroke-width="1.5" opacity=".42"><circle cx="1034" cy="170" r="126"/><circle cx="1034" cy="170" r="93"/><path d="M898 170h272M1034 34v272M938 74l192 192M938 266L1130 74"/></g>
+<circle cx="1034" cy="170" r="79" fill="#0f2029" stroke="#91b5b1" stroke-width="2"/>
+<text x="1034" y="190" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="bold" font-size="72" fill="#f6f7f5" letter-spacing="-5">AK</text>
+<rect x="54" y="49" width="48" height="5" rx="2" fill="#1c766e"/>
+<text x="54" y="90" font-family="Arial,Helvetica,sans-serif" font-size="21" letter-spacing="3" font-weight="700" fill="#1c766e">RESEARCH  /  ACADEMIA  /  ENGINEERING</text>
+<text x="49" y="174" font-family="Georgia,'Times New Roman',serif" font-size="79" letter-spacing="-3" font-weight="bold" fill="#102331">Anikesh Kumar</text>
+<text x="54" y="228" font-family="Arial,Helvetica,sans-serif" font-size="33" font-weight="600" fill="#193c43">CSE Professor · PhD Scholar, DTU</text>
+<text x="54" y="269" font-family="Arial,Helvetica,sans-serif" font-size="29" fill="#445862">AI Researcher · Software Developer</text>
+<path d="M54 300H802" stroke="#bdcecb" stroke-width="2"/>
+</g>
+<rect x="1" y="1" width="1198" height="338" rx="17" stroke="#afbfbe" stroke-width="2" fill="none"/></svg>
