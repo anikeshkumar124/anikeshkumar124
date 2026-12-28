@@ -1,5 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
-<rect width="1200" height="340" rx="6" fill="#0c0c0e"/>
-<rect x="10" y="10" width="1180" height="320" fill="none" stroke="#b89b66" opacity="0.5"/>
-<text x="606" y="132" text-anchor="middle" font-family="Cormorant Garamond, EB Garamond, Garamond, Georgia, 'Times New Roman', serif" font-size="66" letter-spacing="12" fill="#f3efe6">ANIKESH KUMAR</text><line x1="540" y1="166" x2="660" y2="166" stroke="#b89b66" stroke-width="1.5" opacity="1"/><text x="603" y="212" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" letter-spacing="5" fill="#b9b4a8">AI · MACHINE LEARNING · GENERATIVE AI EXPERT</text><text x="600" y="260" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="19" letter-spacing="0" fill="#b9b4a8">M.Tech in Information Technology, Delhi Technological University</text><text x="600" y="290" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="19" letter-spacing="0" fill="#b89b66">Full-stack and AI applications  ·  Systems and security</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="title desc">
+<title id="title">Anikesh Kumar</title>
+<desc id="desc">CSE Professor, PhD Scholar at DTU, AI Researcher and Software Developer.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101b2c"/><stop offset="1" stop-color="#111827"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b89456"/><stop offset="1" stop-color="#e1cf9f"/></linearGradient>
+</defs>
+<rect width="1200" height="300" rx="12" fill="url(#bg)"/>
+<rect x="14" y="14" width="1172" height="272" rx="8" fill="none" stroke="#405267"/>
+<g fill="none" stroke="#a5b7ca" opacity=".16" stroke-width="1.3">
+  <circle cx="1062" cy="151" r="91"/><circle cx="1062" cy="151" r="65"/><circle cx="1062" cy="151" r="37"/>
+  <path d="M971 151H1153M1062 60V242M998 86L1126 216M998 216L1126 86"/>
+  <circle cx="998" cy="86" r="5" fill="#a5b7ca"/><circle cx="1126" cy="216" r="5" fill="#a5b7ca"/>
+</g>
+<rect x="65" y="56" width="4" height="186" rx="2" fill="url(#gold)"/>
+<text x="94" y="80" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="600" letter-spacing="4" fill="#e1cf9f">ACADEMIA  /  RESEARCH  /  ENGINEERING</text>
+<text x="90" y="147" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="67" fill="#f7f4ed">Anikesh Kumar</text>
+<text x="94" y="194" font-family="Arial,Helvetica,sans-serif" font-size="27" fill="#dce5ef">CSE Professor  ·  PhD Scholar, DTU</text>
+<text x="94" y="228" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#abbfd0">AI Researcher  ·  Software Developer</text>
+<line x1="94" y1="253" x2="899" y2="253" stroke="#45576b"/>
 </svg>
