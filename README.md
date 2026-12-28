@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/hero.svg" alt="Anikesh Kumar, Software Developer, M.Tech in Information Technology, DTU. Full-stack and AI applications, systems and security" width="100%"></p>
+<p align="center"><img src="./assets/hero.svg" alt="Anikesh Kumar, AI, Machine Learning and Generative AI Expert, M.Tech in Information Technology, DTU. Full-stack and AI applications, systems and security" width="100%"></p>
 
 <p align="center">
 <a href="https://www.linkedin.com/in/anikesh-kumar-7297aa169/"><img src="https://img.shields.io/badge/LinkedIn-0c0c0e?style=for-the-badge&labelColor=0c0c0e&color=b89b66" alt="LinkedIn"></a>
