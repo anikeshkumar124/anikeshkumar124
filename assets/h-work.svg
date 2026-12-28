@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="70" viewBox="0 0 1200 70">
+<rect width="1200" height="70" rx="6" fill="#0c0c0e"/>
+
+<line x1="60" y1="35" x2="427" y2="35" stroke="#b89b66" stroke-width="1.5" opacity="0.6"/><line x1="773" y1="35" x2="1140" y2="35" stroke="#b89b66" stroke-width="1.5" opacity="0.6"/><text x="603" y="43" text-anchor="middle" font-family="Cormorant Garamond, EB Garamond, Garamond, Georgia, 'Times New Roman', serif" font-size="22" letter-spacing="6" fill="#f3efe6">SELECTED WORK</text>
+</svg>
