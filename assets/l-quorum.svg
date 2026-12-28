@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110">
+<rect width="1200" height="110" rx="6" fill="#0c0c0e"/>
+<rect x="10" y="10" width="1180" height="90" fill="none" stroke="#b89b66" opacity="0.5"/>
+<text x="70" y="68" text-anchor="start" font-family="Cormorant Garamond, EB Garamond, Garamond, Georgia, 'Times New Roman', serif" font-size="30" letter-spacing="0" fill="#b89b66">04</text><line x1="135" y1="32" x2="135" y2="78" stroke="#b89b66" stroke-width="1.5" opacity="0.6"/><text x="170" y="52" text-anchor="start" font-family="Cormorant Garamond, EB Garamond, Garamond, Georgia, 'Times New Roman', serif" font-size="27" letter-spacing="0" fill="#f3efe6">Quorum Consistency</text><text x="170" y="83" text-anchor="start" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" letter-spacing="0" fill="#b9b4a8">Replicated storage under latency and faults</text><text x="1130" y="66" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="28" letter-spacing="0" fill="#b89b66">→</text>
+</svg>
