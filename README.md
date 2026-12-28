@@ -1,48 +1,34 @@
-<p align="center"><img src="./banner.svg" alt="Anikesh Kumar, Software Developer" width="100%"></p>
+<p align="center"><img src="./assets/hero.svg" alt="Anikesh Kumar, Software Developer, M.Tech in Information Technology, DTU. Full-stack and AI applications, systems and security" width="100%"></p>
 
 <p align="center">
-<b>Software Developer</b> · M.Tech in Information Technology, Delhi Technological University<br>
-Full-stack and AI applications · Systems and security
+<a href="https://www.linkedin.com/in/anikesh-kumar-7297aa169/"><img src="https://img.shields.io/badge/LinkedIn-0c0c0e?style=for-the-badge&labelColor=0c0c0e&color=b89b66" alt="LinkedIn"></a>
+<a href="https://github.com/anikeshkumar124?tab=repositories"><img src="https://img.shields.io/badge/All_Repositories-0c0c0e?style=for-the-badge&labelColor=0c0c0e&color=b89b66" alt="All Repositories"></a>
 </p>
+
+<p align="center"><i>I build web and AI applications, and I like understanding what runs underneath them:<br>servers, caches, interpreters and schedulers.</i></p>
+
+<img src="./assets/h-toolkit.svg" alt="Toolkit" width="100%">
+
+<img src="./assets/toolkit.svg" alt="C++, Python, JavaScript, TypeScript, React, Next.js, Node.js, Tailwind CSS, MongoDB, MySQL, Firebase, Docker, Arduino" width="100%">
+
+<img src="./assets/h-work.svg" alt="Selected work" width="100%">
 
 <p align="center">
-<a href="https://www.linkedin.com/in/anikesh-kumar-7297aa169/"><img src="https://img.shields.io/badge/LinkedIn-111827?style=flat-square" alt="LinkedIn"></a>
-<a href="https://github.com/anikeshkumar124?tab=repositories"><img src="https://img.shields.io/badge/All_Repositories-111827?style=flat-square" alt="All repositories"></a>
+<a href="https://github.com/anikeshkumar124/CODECRUCIBLE"><img src="./assets/p-crucible.svg" alt="Code Crucible" width="49%"></a>
+<a href="https://github.com/anikeshkumar124/mini-redis"><img src="./assets/p-redis.svg" alt="Mini Redis" width="49%"></a>
+<a href="https://github.com/anikeshkumar124/sbox-lab"><img src="./assets/p-sbox.svg" alt="S-Box Lab" width="49%"></a>
+<a href="https://github.com/anikeshkumar124/BUS-TRACKER-"><img src="./assets/p-bus.svg" alt="Bus Tracker" width="49%"></a>
 </p>
 
----
+<img src="./assets/h-labs.svg" alt="Experiments and benchmarks" width="100%">
 
-### About
-
-I build web and AI applications, and I like understanding what runs underneath them: servers, caches, interpreters and schedulers.
-
-### Toolkit
-
-| Area | Technologies |
-|---|---|
-| Languages | C++ · Python · JavaScript · TypeScript |
-| Web | React · Next.js · Node.js · Tailwind CSS |
-| Data and cloud | MongoDB · MySQL · Firebase · Docker |
-| Embedded | Arduino |
-
-### Selected work
-
-| Project | Summary |
-|---|---|
-| [**Code Crucible**](https://github.com/anikeshkumar124/CODECRUCIBLE) | Coding practice platform with AI-powered execution and code review |
-| [**Mini Redis**](https://github.com/anikeshkumar124/mini-redis) | Key-value server with asyncio, TTL and persistence |
-| [**S-Box Lab**](https://github.com/anikeshkumar124/sbox-lab) | Chaos-based S-box generation with cryptographic strength metrics |
-| [**Bus Tracker**](https://github.com/anikeshkumar124/BUS-TRACKER-) | School bus tracking with QR check-in and proximity alerts |
-
-### Experiments and benchmarks
-
-| Project | Focus |
-|---|---|
-| [RAG Retrieval Evaluation](https://github.com/anikeshkumar124/rag-retrieval-evaluation-lab) | BM25, TF-IDF and rank fusion with ablations |
-| [Tail Latency Load Balancing](https://github.com/anikeshkumar124/tail-latency-load-balancing-lab) | Load-balancing policies under bursty workloads |
-| [Federated Robustness](https://github.com/anikeshkumar124/federated-robustness-benchmark) | Non-IID clients and Byzantine updates |
-| [Quorum Consistency](https://github.com/anikeshkumar124/quorum-consistency-faultlab) | Replicated storage under latency and faults |
-| [Conformal Regression](https://github.com/anikeshkumar124/conformal-regression-benchmark) | Prediction intervals under covariate shift |
+<p>
+<a href="https://github.com/anikeshkumar124/rag-retrieval-evaluation-lab"><img src="./assets/l-rag.svg" alt="RAG Retrieval Evaluation" width="100%"></a>
+<a href="https://github.com/anikeshkumar124/tail-latency-load-balancing-lab"><img src="./assets/l-latency.svg" alt="Tail Latency Load Balancing" width="100%"></a>
+<a href="https://github.com/anikeshkumar124/federated-robustness-benchmark"><img src="./assets/l-federated.svg" alt="Federated Robustness" width="100%"></a>
+<a href="https://github.com/anikeshkumar124/quorum-consistency-faultlab"><img src="./assets/l-quorum.svg" alt="Quorum Consistency" width="100%"></a>
+<a href="https://github.com/anikeshkumar124/conformal-regression-benchmark"><img src="./assets/l-conformal.svg" alt="Conformal Regression" width="100%"></a>
+</p>
 
 <details>
 <summary><b>More projects</b></summary>
@@ -58,7 +44,6 @@ I build web and AI applications, and I like understanding what runs underneath t
 
 </details>
 
-### Education
+<img src="./assets/h-edu.svg" alt="Education" width="100%">
 
-**M.Tech, Information Technology** · Delhi Technological University · 2023–2025<br>
-**B.Tech, Computer Science and Engineering** · ICFAI University Jharkhand · 2017–2021
+<img src="./assets/education.svg" alt="M.Tech Information Technology, DTU, 2023 to 2025. B.Tech Computer Science and Engineering, ICFAI University Jharkhand, 2017 to 2021" width="100%">
